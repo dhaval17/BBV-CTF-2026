@@ -1,5 +1,5 @@
 # BBV-CTF-2026
-Defcon 34 Bug Bounty Village CTF
+DEF CON 34 Bug Bounty Village CTF
 
 <img src="https://raw.githubusercontent.com/dhaval17/BBV-CTF-2026/refs/heads/main/Images/Front.jpg" alt="Front" width="600" height="600" />
 
